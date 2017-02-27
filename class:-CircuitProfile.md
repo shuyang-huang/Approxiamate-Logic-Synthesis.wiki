@@ -1,8 +1,8 @@
 # `class CricuitProfile;`
 ***
 
-Interface in file `circuit_profile/profile.h`
-Implementation in `circuit_profile/profile.cpp`
++ Interface in file `circuit_profile/profile.h`
++ Implementation in `circuit_profile/profile.cpp`
 
 This class encapsulates the result of profile. This involves:
 
