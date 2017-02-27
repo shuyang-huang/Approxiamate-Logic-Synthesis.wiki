@@ -2,6 +2,6 @@ Welcome to the 490_core wiki!
 
 Development Status:
 
-[x] Profiling Result Class 
+- [x] [[Profiling Result Class |class: CircuitProfile]]
 
-[ ] Profile Circuit Interface (Under development).
+- [ ] Profile Circuit Interface (Under development).
