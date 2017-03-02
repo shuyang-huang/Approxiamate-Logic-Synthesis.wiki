@@ -2,6 +2,8 @@ Welcome to the 490_core wiki!
 
 Development Status:
 
+- [x] [[Dissucss FFC program with Wu|Eamail: Wu's MFFC method]]
+
 - [x] [[Profiling Result Class|class: CircuitProfile]]
 
 - [x] [[Profile Circuit Interface|class: BlifBooleanNet]]
