@@ -15,3 +15,5 @@ Development Status:
 - [ ] Email to Wu Yi to appoint time
 
 - [ ] Try to enumerate MFFC simplification < 6 inputs
+
+- [ ] Testing data upload 
