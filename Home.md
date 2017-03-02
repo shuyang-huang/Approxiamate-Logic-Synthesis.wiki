@@ -12,6 +12,4 @@ Development Status:
 
 - [ ] Email to Wu Yi to appoint time
 
-- [ ] Best solutions for MFFC under 6 inputs
-
-- [ ] Profile debug
+- [ ] Try to enumerate MFFC simplification < 6 inputs
