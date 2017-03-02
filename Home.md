@@ -7,3 +7,11 @@ Development Status:
 - [x] [[Profile Circuit Interface|class: BlifBooleanNet]]
 
 - [ ] Try to use `ABC` to simplify our circuit
+
+- [ ] Approximate core: Probability added
+
+- [ ] Email to Wu Yi to appoint time
+
+- [ ] Best solutions for MFFC under 6 inputs
+
+- [ ] Profile debug
