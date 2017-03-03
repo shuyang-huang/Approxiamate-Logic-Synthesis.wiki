@@ -16,4 +16,4 @@ Development Status:
 
 - [ ] Try to enumerate MFFC simplification < 6 inputs
 
-- [ ] Testing data upload 
+- [x] [[Testing data By 17.Mar.02 upload |../../issues/5]]
