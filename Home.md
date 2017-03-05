@@ -12,7 +12,9 @@ Development Status:
 
 - [ ] Approximate core: Probability added
 
-- [ ] Email to Wu Yi to appoint time
+- [ ] Testing current approximation core with inputs <= 6
+
+- [x] Email to Wu Yi to appoint time
 
 - [ ] Try to enumerate MFFC simplification < 6 inputs
 
