@@ -8,6 +8,8 @@ Development Status:
 
 - [x] [[Profile Circuit Interface|class: BlifBooleanNet]]
 
+- [ ] Replace current error estimation method with Cudd Version
+
 - [ ] Try to use `ABC` to simplify our circuit
 
 - [ ] Approximate core: Probability added
