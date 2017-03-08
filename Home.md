@@ -16,7 +16,7 @@ Development Status:
 
 - [ ] Testing current approximation core with inputs <= 6
 
-- [x] Email to Wu Yi to appoint time
+- [x] [Email to Wu Yi to appoint time] (../issue/6)
 
 - [ ] Try to enumerate MFFC simplification < 6 inputs
 
