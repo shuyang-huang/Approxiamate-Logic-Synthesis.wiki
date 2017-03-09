@@ -22,4 +22,4 @@ Development Status:
 
 - [x] [Testing data By 17.Mar.02 upload] (../issues/5)
 
-- [x] [Testing data By 17.Mar.08 upload] (../issues/7)
+- [x] [Testing data By 17.Mar.08 upload, circuits Wu provided] (../issues/7)
