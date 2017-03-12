@@ -2,7 +2,7 @@ Welcome to the 490_core wiki!
 
 Development Status:
 
-- [x] [[Dissucss FFC program with Wu|Eamail: Wu's MFFC method]]
+- [x] [[Dissucss FFC program with Wu|Email: Wu's MFFC method]]
 
 - [x] [[Profiling Result Class|class: CircuitProfile]]
 
@@ -18,7 +18,7 @@ Development Status:
 
 - [x] [Email to Wu Yi to appoint time] (../issue/6)
 
-- [ ] Try to enumerate MFFC simplification < 6 inputs
+- [ ] [[Try to enumerate MFFC simplification < 6 inputs|Utility: Precomp]]
 
 - [x] [Testing data By 17.Mar.02 upload] (../issues/5)
 
