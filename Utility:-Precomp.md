@@ -3,9 +3,9 @@
 
 This is an independent utility program:
 
-Location: `util/precomp`
-Entry point: `util/precomp/gen.cpp`
-Major implementation: `util/precomp/{lut3, lut4, lut6}.cpp`, `util/precomp/common.h`
+* Location: `util/precomp`
+* Entry point: `util/precomp/gen.cpp`
+* Major implementation: `util/precomp/{lut3, lut4, lut6}.cpp`, `util/precomp/common.h`
 
 This program enumerates all decomposable functions with less than 6 inputs.
 
