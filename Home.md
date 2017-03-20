@@ -10,7 +10,7 @@ Development Status:
 - [ ] Approximate core: Probability added
 - [ ] Testing current approximation core with inputs <= 6
 - [x] [Email to Wu Yi to appoint time](../issue/6)
-- [ ] [Try to enumerate MFFC simplification < 6 inputs|Utility: Precomp]]
+- [ ] [[Try to enumerate MFFC simplification < 6 inputs|Utility: Precomp]]
 - [x] [Testing data By 17.Mar.02 upload](../issues/5)
 - [x] [Testing data By 17.Mar.08 upload, circuits Wu provided](../issues/7)
 - [ ] Probabilitic method for selecting MFFCs
