@@ -5,6 +5,12 @@ These classes implements a very simple path manager.
 + Interface in file `common/resource.h`
 + Implementation in `common/resource.cpp`
 
+Constants:
++ `Path ProjectBase` Base path of the project (folder containing top "CMakeLists.txt")
++ `Path McncPath` suppose to contain original MCNC blif files.
++ `Path McncAigPath` suppose to contain the aig version of MCNC test cases.
++ `FileClass fBlif` ".blif" file class
+
 Here comes a very simple (3 minute) tutorial:
 
 *  Defines a "Path" object, you can also end it with "/", which is the same.
