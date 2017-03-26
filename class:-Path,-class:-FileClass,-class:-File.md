@@ -1,4 +1,4 @@
-# class: Path, class: FileClass, class: File
+## `class Path; class FileClass; class: File;`
 ***
 These classes implements a very simple path manager.
 
