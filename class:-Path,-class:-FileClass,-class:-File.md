@@ -1,26 +1,47 @@
 # class: Path, class: FileClass, class: File
 ***
 These classes implements a very simple path manager.
-You can easily manipulate path as follows:
+
++ Interface in file `common/resource.h`
++ Implementation in `common/resource.cpp`
+
+Here comes a very simple (3 minute) tutorial:
+
+*  Defines a "Path" object, you can also end it with "/", which is the same.
 ```cxx
-// Defines a "Path" object, you can also end it with "/", which is the same.
 Path circuit("/home/circuit"); 
-// prints '/home/circuit/Myfile.blif', this overloads the "/" operator on path
+std::cout << path.toString() << std::endl;
+
+* Accesses a file under a directory
+```cxx
+//prints '/home/circuit/Myfile.blif', this overloads the "/" operator on path
 std::cout << circuit / "Myfile.blif" << std::endl; 
-// Defines a "template" for files ends with '.blif"
+```
+* Defines a "template" for files ends with `.blif`
+```cxx
 FileClass fBlif(".blif");
-// Generates a "File" Object with name "test.blif"
+// prints an example of such file
+std::cout << fBlif.toString() << std::endl;
+```
+* This generates a "File" Object with name "test.blif".
+A File Object is compatible with `std::string:`
+```cxx
 File test = fBlif("test");
-// A File Object is compatible with std::string:
 // prints "/home/circuit/test.blif"
 std::cout << circuit / test << std::endl;
-// Files can have extra "tags", e.g.
+```
+* Files can have extra "tags", e.g.
+```cxx
 // This prints "/home/circuit/test_0.blif"
 std::cout << circuit / test["0"] << std::endl;
-// [] operator again returns File object, so that you can do:
+```
+`[] operator` again returns File object, so that you can do:
+```cxx
 // prints "/home/circuit/test_0_1.blif"
 std::cout << circuit / fBlif("test")["0"]["1"] << std::endl;
-// Specially this tags also overloads integers, you can also
+```
+Specially this tags also overloads integers, you can also
+```cxx
 // prints "/home/circuit/test_0_abc.blif"
 std::cout << circuit / fBlif("test")[0]["abc"] << std::endl;
 ```
