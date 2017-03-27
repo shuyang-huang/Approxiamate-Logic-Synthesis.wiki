@@ -17,6 +17,13 @@ Here comes a very simple (3 minute) tutorial:
 ```cxx
 Path circuit("/home/circuit"); 
 std::cout << path.toString() << std::endl;
+```
+You can use `.sub()` method to construct a path under a given path. No need to worry about the backslashes, they are automatically taken care of.
+```cxx
+Path subdir = circuit.sub("/abc").sub("ccc//");
+// Prints "/home/circuit/abc/ccc/"
+std::cout << subdir.toString() << std::endl;
+```
 
 * Accesses a file under a directory
 ```cxx
