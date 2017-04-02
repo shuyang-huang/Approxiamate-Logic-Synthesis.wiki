@@ -3,7 +3,7 @@ Welcome to the 490_core wiki!
 Development Status:
 
 - [x] [[Dissucss FFC program with Wu|Email: Wu's MFFC method]]
-- [x] [[Profiling Result Class|class: CircuitProfile]]
+- [x] <del>Profiling Result Class</del> (Decrepted, use native simulator instead) 
 - [x] [[Profile Circuit Interface|class: BlifBooleanNet]]
 - [ ] Replace current error estimation method with Cudd Version
 - [ ] Try to use `ABC` to simplify our circuit
