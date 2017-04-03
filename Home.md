@@ -4,7 +4,7 @@ Development Status:
 
 - [x] [[Dissucss FFC program with Wu|Email: Wu's MFFC method]]
 - [x] <del>Profiling Result Class</del> (Decrepted, use native simulator instead) 
-- [x] [[Profile Circuit Interface|class: BlifBooleanNet]]
+- [x] <del>Profile Circuit Interface</del> (Decrepted, use native simulator instead)
 - [ ] Replace current error estimation method with Cudd Version
 - [ ] Try to use `ABC` to simplify our circuit
 - [ ] Approximate core: Probability added
