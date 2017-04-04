@@ -16,3 +16,4 @@ Development Status:
 - [ ] Probabilitic method for selecting MFFCs
 - [x] [[Simple path manager|class: Path, class: FileClass, class: File]]
 - [x] [[Native combination simulator|Native Combinational Simulator]]
+- [x] [[A `StopWatch` class for easier timing|class: StopWatch]]
