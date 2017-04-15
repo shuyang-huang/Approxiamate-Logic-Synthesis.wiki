@@ -25,3 +25,9 @@ Implementation of the simulation runner:
 
 `profileBySimulator()` as its name suggests, run the native simulation. It returns an instance of class `BlifNetwork::SimulationResult`. The definition is given in `MFFC/interface.h`. It's attribute name should be self explanatory. Note the `(\w+)Results` attributes are vector of vectors. The outermost layer is number of samples, and each internal layer corresponds to a node. For instance, given 2 samples and 3 inputs, the `inputResult` result would be like `{Vector<int>[3],Vector<int>[3]}`. The `(\w+)Name` attributes acquires the name of the nodes.
 
+## Ordering of variables
+
+All the ordering in the program follows the following 2 rules 
+* Ordering begins with 0
+* We order the inputs/variables etc. by their index. 
+For example, when you use `vector<String> v{"x1", "x2", "x3"}`, to perform a projection on the simulation result, we see that `v[0]=="x1"`, `v[1]=="x2"`, `v[2]=="x3"`. Thus the order of the inputs (ascending) is `x1, x2, x3`. When you access them, for example you access them by `string s("110")`, we see that `s[0] == '0'`, `s[1]=='1'` and `s[2]=='0'`. This corresponds to `v[0]`, `v[1]`, `v[2]`. Thus you are selecting `v[1] == "xs"` and `v[2] == "x3"`
