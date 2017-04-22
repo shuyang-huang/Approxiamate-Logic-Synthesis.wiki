@@ -6,7 +6,7 @@ Development Status:
 - [x] <del>Profiling Result Class</del> (Decrepted, use native simulator instead) 
 - [x] <del>Profile Circuit Interface</del> (Decrepted, use native simulator instead)
 - [ ] Replace current error estimation method with Cudd Version
-- [x] Try to use `ABC` to simplify our circuit
+- [x] [[Try to use `ABC` to simplify our circuit|ExABC]]
 - [ ] Approximate core: Probability added
 - [ ] Testing current approximation core with inputs <= 6
 - [x] [Email to Wu Yi to appoint time](../issue/6)
