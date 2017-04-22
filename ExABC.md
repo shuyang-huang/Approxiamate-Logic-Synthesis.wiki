@@ -1,8 +1,4 @@
-```
-//
-// Created by tripack on 17-3-29.
-//
-
+```cxx
 #include <common.h>
 #include <resource.h>
 #include <random>
