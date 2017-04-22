@@ -12,8 +12,6 @@
 int main() {
 
     auto& abc = ExAbc::getInstance();
-
-    auto& abc = ExAbc::getInstance();
     abc.reboot();
     abc.loadBlif(TempPath / "C880__0.blif");
     abc.execute("sweep");
